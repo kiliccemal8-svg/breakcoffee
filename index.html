@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Break Coffee | Kağıthane • Kova Waffle &amp; Specialty Coffee</title>
+  <meta name="description" content="En iyi hikayeler bir fincan kahveyle başlar. Cem Sultan Cad. No: 3A, Emniyetevleri, Kağıthane. 199 TL Kova Waffle + 1 İçecek İkram, taze kahveler ve limonatalar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Üst Duyuru Çubuğu -->
+  <div class="announcement-bar">
+    <div class="container announcement-inner">
+      <div class="announcement-text">
+        <span class="badge-fire">KAMPANYA</span>
+        <span>Dolu Dolu <strong>Kova Waffle sadece 199 ₺</strong> — Yanında 1 Çay veya Limonata İkram!</span>
+      </div>
+      <div class="status-pill" id="openStatus">
+        <span class="status-dot"></span>
+        <span id="openStatusText">07:00 – 01:00 Açık</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigasyon -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Break Coffee Ana Sayfa">
+        <!-- Roma Rakamlı Saat & Fincan Logosu -->
+        <svg class="brand-logo" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="40" cy="40" r="37" stroke="#C89B54" stroke-width="2" fill="#231712" />
+          <circle cx="40" cy="40" r="31" stroke="#C89B54" stroke-width="1" stroke-dasharray="2 3" opacity="0.7" />
+          <circle cx="40" cy="40" r="24" fill="#322119" stroke="#E5C896" stroke-width="1.2" />
+          <!-- Saat işaretleri -->
+          <line x1="40" y1="6" x2="40" y2="11" stroke="#E5C896" stroke-width="1.8" />
+          <line x1="40" y1="69" x2="40" y2="74" stroke="#E5C896" stroke-width="1.8" />
+          <line x1="6" y1="40" x2="11" y2="40" stroke="#E5C896" stroke-width="1.8" />
+          <line x1="69" y1="40" x2="74" y2="40" stroke="#E5C896" stroke-width="1.8" />
+          <!-- Kahve fincanı -->
+          <path d="M29 37H48V45C48 49.5 44.5 53 40 53H37C32.5 53 29 49.5 29 45V37Z" stroke="#F5E6CC" stroke-width="2" fill="#C89B54" fill-opacity="0.22" />
+          <path d="M48 39.5H51.5C53.4 39.5 55 41.1 55 43C55 44.9 53.4 46.5 51.5 46.5H48" stroke="#F5E6CC" stroke-width="2" stroke-linecap="round" />
+          <line x1="27" y1="56" x2="50" y2="56" stroke="#E5C896" stroke-width="1.8" stroke-linecap="round" />
+          <!-- Buhar -->
+          <path d="M35 33C35 31 36.5 30 36.5 28" stroke="#E5C896" stroke-width="1.6" stroke-linecap="round" />
+          <path d="M40 32C40 29.8 41.5 28.8 41.5 26.5" stroke="#E5C896" stroke-width="1.6" stroke-linecap="round" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">BREAK COFFEE</span>
+          <span class="brand-sub">EST. 2025 • KAĞITHANE</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#kampanya">Kova Waffle</a>
+        <a href="#menu">Menü</a>
+        <a href="#hikayemiz">Hikayemiz</a>
+        <a href="#sss">SSS</a>
+        <a href="#konum">Konum</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://maps.google.com/?q=Cem+Sultan+Cad.+No:+3A,+Emniyetevleri,+Kagithane,+Istanbul" target="_blank" rel="noopener" class="btn btn-outline-sm">Yol Tarifi</a>
+        <a href="#menu" class="btn btn-primary-sm">QR Menü</a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Menüyü aç" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Bölümü -->
+  <section class="hero" id="top">
+    <div class="hero-bg">
+      <img src="assets/hero-waffle-coffee.jpg" alt="Break Coffee Kova Waffle ve Taze Kahve" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-eyebrow">
+        <span class="dot"></span>
+        Emniyetevleri, Kağıthane • Her Gün 07:00 – 01:00
+      </div>
+      <h1>En iyi hikayeler <em>bir fincan kahveyle</em> başlar.</h1>
+      <p class="hero-lead">
+        Sabahın ilk taze kahvesinden gece yarısı tatlı molasına… Dolu dolu <strong>199 ₺ Kova Waffle</strong>, yanında ikram çay veya limonata ve özenle hazırlanan kahve çeşitleriyle Break Coffee’de mola zamanı.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary">Menüyü Keşfet</a>
+        <a href="#kampanya" class="btn btn-glass">199 ₺ Kova Waffle Kampanyası</a>
+      </div>
+
+      <div class="hero-info-grid">
+        <div class="info-card">
+          <span class="info-label">Çalışma Saatleri</span>
+          <strong>07:00 – 01:00</strong>
+          <small>Haftanın 7 günü açık</small>
+        </div>
+        <div class="info-card">
+          <span class="info-label">İmza Lezzet</span>
+          <strong>Kova Waffle 199 ₺</strong>
+          <small>+1 Çay veya Limonata İkram</small>
+        </div>
+        <div class="info-card">
+          <span class="info-label">Rezervasyon</span>
+          <strong>Gerekmez</strong>
+          <small>Çıkın gelin, yeriniz hazır</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- İmza Kampanya: Kova Waffle -->
+  <section class="section signature-section" id="kampanya">
+    <div class="container signature-grid">
+      <div class="signature-media">
+        <div class="media-frame">
+          <img src="assets/kova-waffle-fistik.jpg" alt="Break Fıstık Kova Waffle" loading="lazy" />
+          <div class="floating-price">
+            <span class="price-tag">Sadece</span>
+            <strong>199 ₺</strong>
+            <span class="price-sub">+1 İçecek Bedava</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="signature-content">
+        <span class="section-eyebrow">İmza Lezzetimiz</span>
+        <h2>Dolu Dolu <em>Kova Waffle</em> &amp; Break Fıstık</h2>
+        <p>
+          Çıtır waffle küpleri, akışkan sütlü ve beyaz Belçika çikolatası, taze muz ve çilek dilimleri, bol kavrulmuş Antep fıstığıyla kraft kovada servis edilir. Üstelik her kova waffle yanında <strong>1 adet demleme çay ya da ev yapımı limonata ikram!</strong>
+        </p>
+
+        <ul class="feature-list">
+          <li><span>✓</span> Taze hamurla siparişe özel hazırlanan sıcak waffle parçaları</li>
+          <li><span>✓</span> Antep fıstıklı, çikolata şölenli ve meyveli çeşit seçenekleri</li>
+          <li><span>✓</span> Yanında ücretsiz 1 bardak çay veya buz gibi limonata</li>
+        </ul>
+
+        <!-- İnteraktif Menüye Özel Kahve Yükseltme Hesaplayıcısı -->
+        <div class="combo-builder">
+          <div class="combo-header">
+            <span class="combo-title">Menüye Özel İçecek Seçimi</span>
+            <span class="combo-total">Toplam: <strong id="comboTotal">199 ₺</strong></span>
+          </div>
+          <div class="combo-options" id="comboOptions">
+            <button type="button" class="combo-chip active" data-add="0">
+              <span>Çay veya Limonata</span>
+              <small>İkram (0 ₺)</small>
+            </button>
+            <button type="button" class="combo-chip" data-add="50">
+              <span>Filtre Kahve / Americano</span>
+              <small>+50 ₺</small>
+            </button>
+            <button type="button" class="combo-chip" data-add="75">
+              <span>Cappuccino / Latte</span>
+              <small>+75 ₺</small>
+            </button>
+            <button type="button" class="combo-chip" data-add="100">
+              <span>Iced Latte / Aromalı Kahve</span>
+              <small>+100 ₺</small>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dijital / QR Menü -->
+  <section class="section menu-section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">Dijital &amp; QR Menü</span>
+          <h2>Break Coffee Menüsü</h2>
+        </div>
+        <p class="section-desc">
+          Kategorilere göre filtreleyerek tüm waffle, kahve ve içecek çeşitlerimizi inceleyebilirsiniz.
+        </p>
+      </div>
+
+      <!-- Kategori Filtreleri -->
+      <div class="menu-tabs" role="tablist" aria-label="Menü Kategorileri">
+        <button class="tab-btn active" data-category="all" role="tab" aria-selected="true">Tümü</button>
+        <button class="tab-btn" data-category="waffle" role="tab" aria-selected="false">Kova Waffle</button>
+        <button class="tab-btn" data-category="hot-coffee" role="tab" aria-selected="false">Sıcak Kahveler</button>
+        <button class="tab-btn" data-category="cold" role="tab" aria-selected="false">Soğuk &amp; Limonata</button>
+        <button class="tab-btn" data-category="tea" role="tab" aria-selected="false">Çaylar</button>
+        <button class="tab-btn" data-category="bowl" role="tab" aria-selected="false">Sıcak Kaseler</button>
+      </div>
+
+      <!-- Menü Kartları (JS ile doldurulur) -->
+      <div class="menu-grid" id="menuGrid"></div>
+
+      <div class="menu-note">
+        * Menü fiyatları demo ön çalışması için Instagram paylaşımlarınız baz alınarak hazırlanmıştır. Gerçek fiyat listenizi ilettiğinizde anında güncellenir.
+      </div>
+    </div>
+  </section>
+
+  <!-- Hikayemiz & Atmosfer -->
+  <section class="section story-section" id="hikayemiz">
+    <div class="container story-grid">
+      <div class="story-content">
+        <span class="section-eyebrow">Hikayemiz • Est. 2025</span>
+        <h2>Kağıthane’de sıcak bir <em>mola noktası</em></h2>
+        <p>
+          2025 yılında Emniyetevleri’nde kapılarımızı açarken tek bir hayalimiz vardı: İnsanların günün yoğunluğundan sıyrılıp kaliteli kahve, bol malzemeli tatlılar ve samimi bir ortamla buluşabileceği bir mahalle durağı yaratmak.
+        </p>
+        <p>
+          Sabah <strong>07:00</strong>’de işe ya da okula giderken taze demlenmiş kahvenizi alabilir, gece <strong>01:00</strong>’e kadar arkadaşlarınızla Kova Waffle eşliğinde sohbetin tadını çıkarabilirsiniz.
+        </p>
+
+        <div class="stats-row">
+          <div class="stat-item">
+            <strong>18 Saat</strong>
+            <span>Kesintisiz Hizmet</span>
+          </div>
+          <div class="stat-item">
+            <strong>199 ₺</strong>
+            <span>Kova Waffle + İkram</span>
+          </div>
+          <div class="stat-item">
+            <strong>%100</strong>
+            <span>Taze Günlük Hazırlık</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="story-media">
+        <img src="assets/coffee-atmosphere.jpg" alt="Break Coffee Barista ve Kahve Atmosferi" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Sıkça Sorulan Sorular -->
+  <section class="section faq-section" id="sss">
+    <div class="container faq-wrapper">
+      <div class="section-header centered">
+        <span class="section-eyebrow">Merak Edilenler</span>
+        <h2>Sıkça Sorulan Sorular</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item active">
+          <button class="faq-question" aria-expanded="true">
+            <span>Kova Waffle ne kadar? İkram dahil mi?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Dolu dolu Kova Waffle sadece <strong>199 ₺</strong>’dir. Üstelik yanında 1 adet çay veya ferahlatıcı limonata ikramımızdır.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Konumunuz tam olarak nerede?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p><strong>Cem Sultan Cad. No: 3A, Emniyetevleri, Kağıthane / İstanbul</strong> adresindeyiz. Aşağıdaki harita bölümünden tek tıkla yol tarifi alabilirsiniz.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Çalışma saatleriniz nedir?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Haftanın her günü sabah <strong>07:00</strong>’den gece <strong>01:00</strong>’e kadar hizmet veriyoruz.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Menünüzde waffle dışında neler var?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Zengin sıcak ve soğuk kahve çeşitleri, taze demleme çaylar, ferahlatıcı limonatalar ve doyurucu sıcak kase çeşitleri sunuyoruz.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Gelmeden önce rezervasyon gerekli mi?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Hayır, rezervasyon gerekmiyor. Dilediğiniz zaman gelmeniz yeterli!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Konum & İletişim -->
+  <section class="section location-section" id="konum">
+    <div class="container location-grid">
+      <div class="location-info">
+        <span class="section-eyebrow">Bizi Ziyaret Edin</span>
+        <h2>Break Coffee’de Buluşalım</h2>
+        <p class="location-desc">
+          Kağıthane Emniyetevleri’nin kalbinde, kahve kokusu eşliğinde keyifli bir mola için bekliyoruz.
+        </p>
+
+        <div class="contact-cards">
+          <div class="contact-row">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Adres</strong>
+              <p>Cem Sultan Cad. No: 3A, Emniyetevleri, Kağıthane / İstanbul</p>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div class="contact-icon">🕒</div>
+            <div>
+              <strong>Çalışma Saatleri</strong>
+              <p>Her gün 07:00 – 01:00</p>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div class="contact-icon">📸</div>
+            <div>
+              <strong>Instagram</strong>
+              <p><a href="https://instagram.com/breakcoffee2025" target="_blank" rel="noopener">@breakcoffee2025</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="location-buttons">
+          <a href="https://maps.google.com/?q=Cem+Sultan+Cad.+No:+3A,+Emniyetevleri,+Kagithane,+Istanbul" target="_blank" rel="noopener" class="btn btn-primary">
+            Google Haritalar’da Aç
+          </a>
+          <a href="https://instagram.com/breakcoffee2025" target="_blank" rel="noopener" class="btn btn-outline-dark">
+            Instagram’da Takip Et
+          </a>
+        </div>
+      </div>
+
+      <div class="map-card">
+        <iframe
+          title="Break Coffee Konum Haritası"
+          src="https://maps.google.com/maps?q=Cem%20Sultan%20Cad.%20No%3A%203A%2C%20Emniyetevleri%2C%20Kagithane%2C%20Istanbul&t=&z=16&ie=UTF8&iwloc=&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>BREAK COFFEE</strong>
+        <span>En iyi hikayeler bir fincan kahveyle başlar.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#kampanya">Kova Waffle</a>
+        <a href="#menu">Menü</a>
+        <a href="#hikayemiz">Hikayemiz</a>
+        <a href="#sss">SSS</a>
+        <a href="#konum">Konum</a>
+      </div>
+      <div class="footer-copy">
+        © 2025–2026 Break Coffee • Emniyetevleri, Kağıthane
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
